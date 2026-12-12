@@ -124,6 +124,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   <div style="display:flex;align-items:center;gap:20px;flex-wrap:wrap;justify-content:flex-end">
     <a href="/" class="nav-link">About</a>
     <a href="/weather-watch.html" class="nav-link">Weather Watch</a>
+    <a href="/bridge.html" class="nav-link">Bridge</a>
     <a href="/poolos-roadmap-public.html" class="nav-link">Roadmap</a>
     <a href="/support.php" class="nav-link active">Support</a>
     <a href="https://apps.apple.com/us/app/pool-os/id6762061986">
